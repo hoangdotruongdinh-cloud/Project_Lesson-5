@@ -1,31 +1,42 @@
-# Try-on (GenAI4Dev K1)
+# Project Lesson 5
 
-## Giới thiệu
-Dự án “Try-on” là ứng dụng thử đồ (virtual try-on) theo hướng GenA
-- Backlog tổng quan: xem `PB.md`
-- Sprint 1 backlog: xem `sprints/sprint1.md`
-- User stories chi tiết: xem `sprints/US-01.md` và `sprints/US-02.md`
+Ứng dụng quản lý thời trang / hồ sơ người dùng.
 
-## Tech stack (định hướng)
-- Frontend: React + Vite + TailwindCSS
-- Backend: Node.js + Express
-- Database & Storage: Supabase
-- Auth: JWT
+## Yêu cầu hệ thống
+- Node.js (v18+)
+- npm hoặc yarn
 
-## Cấu trúc repo
-- `.cursor/`: rules/commands cho Cursor
-- `sprints/`: user stories + sprint backlog
-- `PB.md`: product backlog
-- `README.md`: tài liệu dự án
+## Hướng dẫn cài đặt và chạy project
 
-## Hướng dẫn vibe code
-- Bám theo các tasks liệt kê trong sprint backlog, hãy ra lệnh cho AI thực hiện từng task một. Nhớ @ các files liên quan tới tasks khi ra lệnh.
-- Sử dụng các commands hợp lý trong quá trình vibe code.
-- Prompt mẫu hoàn thành task 1: 
+### 1. Cài đặt Backend
+Di chuyển vào thư mục backend và cài đặt các thư viện:
+```bash
+cd backend
+npm install
 ```
-Hãy triển khai Task 1 trong @sprints/sprint1.md: Thiết lập Project.
+
+Tạo file biến môi trường từ file mẫu:
+```bash
+cp .env.example .env
 ```
-- Prompt mẫu hoàn thành task 2: 
+(Sau đó bạn hãy mở file `.env` lên và điền các thông số Supabase của bạn vào).
+
+Khởi động server backend (chế độ development):
+```bash
+npm run dev
 ```
-@PB.md, @US-01.md, @US-02.md, @sprints/sprint1.md: Hãy triển khai Task 2 trong @sprints/sprint1.md: Tạo Landing Page.
+
+### 2. Cài đặt Frontend
+Mở một terminal mới, di chuyển vào thư mục frontend và cài đặt các thư viện:
+```bash
+cd frontend
+npm install
 ```
+
+Khởi động frontend development server:
+```bash
+npm run dev
+```
+
+- **Frontend** chạy tại: http://localhost:5173
+- **Backend API** chạy tại: http://localhost:5000

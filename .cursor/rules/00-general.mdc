@@ -9,6 +9,10 @@ alwaysApply: true
 README.md: project documentation.
 .gitignore: git ignore file.
 sprints/: user stories and sprint backlog (US-01.md, US-02.md, sprint1.md, PB.md).
+backend/: NodeJS/Express server files.
+  - src/: Backend source code (controllers, routes, middlewares).
+frontend/: React/Vite client application.
+  - src/: Frontend source code (components, pages).
 
 => Always use the structure above to understand the project when writing code. 
 => When creating new files or folders, place them in the appropriate location according to this structure. 
